@@ -7,6 +7,7 @@
 
 **Öğretmen Üret:** Kurum, seçtiği plana göre öğretmen ekleyebilir.
 > Öğretmen kayıtları otomatik şekilde, kurum adları baz alınarak üretilebilir.
+
 > Öğretmen kayıtları istenilen adlara göre üretilirler.
 
 **Öğrenci Üret:** Kurum seçilen plana göre öğrenci ekleyebilir.
@@ -43,6 +44,11 @@
 
 **Öğretmen Sınav Paylaşımı:** Kurum içerisindeki öğretmenler sınavları birbirleri ile paylaşıp sınav değerlendirme işlemlerini paylaşabilir.
 
-**Ö
+**Öğretmen Dosya Paylaşımı:** Öğretmen öğrencileri ile döküman paylaşabilir, dökümanlara notlar düşebilir.
+>PDF, .png, .jpg
+
+**Öğretmen Bildirimi:** Öğretmen öğrencilere bildirim gönderebilir.
+>Masaüstü bildirimleri, belki telefon ve mail bildirimleri.
+
 
 
