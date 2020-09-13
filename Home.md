@@ -6,7 +6,7 @@
 # Sayfalar
 ## Ana Sayfa(Tanıtıcı sayfa)
 
-## Kurum Sayfa(öğretmen, öğrenciler)
+### Kurum Sayfa(öğretmen, öğrenciler)
 * Duyuru
 * FAQ
 * Yönetici paneli
