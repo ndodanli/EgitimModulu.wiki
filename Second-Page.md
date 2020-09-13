@@ -1,22 +1,49 @@
 # Gereksinim analizi
 
 ### Ana Sayfa
-**Kurum kayıt ol:** Kurumlar, seçtikleri plana göre uygulamaya kayıt olabilirler.
+**Kurum Kayıt Ol:** Kurum, seçtiği plana göre uygulamaya kayıt olabilir.
 
-**Kurum giriş yap:** Kurumlar seçilen güvenlik yöntemine göre giriş yapar(2FA).
+**Kurum Giriş Yap:** Kurum seçilen güvenlik yöntemine göre giriş yapar(2FA).
 
-**Öğretmen üret:** Kurumlar, seçtikleri plana göre öğretmen ekleyebilirler.
-> Opsiyon 1: Öğretmen kayıtları otomatik şekilde, kurum adları baz alınarak üretilir.
+**Öğretmen Üret:** Kurum, seçtiği plana göre öğretmen ekleyebilir.
+> Öğretmen kayıtları otomatik şekilde, kurum adları baz alınarak üretilebilir.
 
-> Opsiyon 2: Öğretmen kayıtları istenilen adlara göre üretilirler.
+> Öğretmen kayıtları istenilen adlara göre üretilirler.
 
-**Öğrenci üret:** Kurumlar, seçilen plana göre öğrenci ekleyebilirler.
-> Opsiyon 1: Öğrenci kayıtları otomatik şekilde, kurum adları baz alınarak üretilir.
+**Öğrenci Üret:** Kurum seçilen plana göre öğrenci ekleyebilir.
+>Kurum öğrenci üretmesi için öğretmenlere yetki verebilir(aynı öğrenci numarasına sahip öğrenciler birbirlerinin yerini alır ve tek kayıt kalır)
 
-> Opsiyon 2: Öğrenci kayıtları istenilen adlara göre üretilirler.
+> Öğrenci kayıtları otomatik şekilde, kurum adları baz alınarak üretilebilir.
 
-**Öğretmen Profil Düzenleme:** Öğretmenler, oluşturulan kayıtları için profil düzenleyebilirler.
+> Öğrenci kayıtları istenilen adlara göre üretilebilir.
 
-**Öğrenci Profil Düzenleme:** Öğrenciler, oluşturulan kayıtları için profil düzenleyebilirler.
+**Öğretmen İçin Öğrenci Ekle:** Öğretmen kurumda bulunan öğrencileri dersine ekleyebilir.
 
-**6.
+**Öğretmen İçin Öğrenci Çıkar:** Öğretmen dersinde bulunan öğrencileri dersinden çıkarabilir.
+
+**Öğretmen İçin Öğrenci Güncelle:** Öğretmen, dersinde bulunan öğrencileri gözlemleyebilir ve güncelleyebilir.
+
+**Öğretmen Profil Düzenleme:** Öğretmen, oluşturulan kayıtı için profil düzenleyebilir.
+
+**Öğrenci Profil Düzenleme:** Öğrenci, oluşturulan kayıtı için profil düzenleyebilir.
+
+**Öğretmen Sınav Hazırlama:** Öğretmen, öğrenciler için sınav hazırlayabilir.
+>Öğretmen resim yükleyerek ya da yazım aracını kullanarak **klasik sınav** hazırlayabilir.
+
+>Öğretmen test sınavı aracını kullanarak **test sınavı** hazırlayabilir.
+
+**Öğrenci Sınava Katılma:** Öğrenci sınavın tipine göre sınava katılabilir.
+>Test sınavı olabilir.
+
+>Klasik sınav olabilir.
+
+**Öğretmen Sınav Değerlendirme:** Öğretmen sınavı isteğine göre değerlendirebilir.
+>Test sınavını otomatik değerlendirmeye alabilir ya da kendi değerlendirebilir.
+
+>Klasik sınavı kendi değerlendirebilir.
+
+**Öğretmen Sınav Paylaşımı:** Kurum içerisindeki öğretmenler sınavları birbirleri ile paylaşıp sınav değerlendirme işlemlerini paylaşabilir.
+
+**Ö
+
+
