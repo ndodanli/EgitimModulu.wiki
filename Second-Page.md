@@ -7,7 +7,6 @@
 
 **Öğretmen Üret:** Kurum, seçtiği plana göre öğretmen ekleyebilir.
 > Öğretmen kayıtları otomatik şekilde, kurum adları baz alınarak üretilebilir.
-
 > Öğretmen kayıtları istenilen adlara göre üretilirler.
 
 **Öğrenci Üret:** Kurum seçilen plana göre öğrenci ekleyebilir.
