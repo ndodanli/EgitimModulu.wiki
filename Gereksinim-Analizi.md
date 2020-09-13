@@ -8,6 +8,19 @@
 
 **Kurum Duyurusu:** Kurum, öğretmenler ve öğrenciler için duyuru yapabilir.
 
+**Kurum Admin Paneli Öğretmenler:** Kurum, admin panelinden öğretmen ekleyebilir, çıkarabilir ve güncelleyebilir.
+
+**Kurum Admin Paneli Öğrenciler:** Kurum, admin panelinden öğrenci ekleyebilir, çıkarabilir ve güncelleyebilir.
+
+**Kurum Admin Paneli Yetkiler:** Kurum, admin panelinden öğretmen ve öğrencilere yetkiler verebilir.
+>Örn. öğrenci işlemleri, dökümantasyon işlemleri...
+
+**Kurum Admin Paneli İstatistikler:** Kurum, admin panelinden öğretmen ve öğrenciler ile ilgili istatistiklere ulaşabilir.
+>Öğretmen için şikayet, memnuniyet istatistikleri, nedenleri
+>Öğrenci için sınav başarı durumu, branşa özel konu eksiklikleri, genel başarı durumu
+
+**
+
 **Öğretmen Duyurusu:** Öğretmen, öğrenciler için duyuru yapabilir.
 
 **Öğretmen Üret:** Kurum, seçtiği plana göre öğretmen ekleyebilir.
