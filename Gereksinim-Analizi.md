@@ -2,6 +2,13 @@
 
 ## Fonksiyonel Gereksinimler
 
+**Sık Sorulan Sorular:** Uygulamanın, uygulamaya kayıt olan kullanıcıları(kurum, öğretmen, öğrenci) doğru şekilde yönlendirebilmesi.
+>Örn. kurum için öğretmen, öğrenci ekleme ve admin paneli işlemleri.
+
+>Örn. öğretmen için kurumda kayıtlı kullanıcıları dersine ekleme, profili düzenleme, branş belirleme işlemleri.
+
+>Örn. öğrenci için sınavlara katılma, takip etme, döküman takibi işlemleri.
+
 **Kurum Kayıt Ol:** Kurum, seçtiği plana göre uygulamaya kayıt olabilir(Email onaylama).
 
 **Kurum Giriş Yap:** Kurum seçilen güvenlik yöntemine göre giriş yapar(2FA).
@@ -18,8 +25,6 @@
 **Kurum Admin Paneli İstatistikler:** Kurum, admin panelinden öğretmen ve öğrenciler ile ilgili istatistiklere ulaşabilir.
 >Öğretmen için şikayet, memnuniyet istatistikleri, nedenleri
 >Öğrenci için sınav başarı durumu, branşa özel konu eksiklikleri, genel başarı durumu
-
-**
 
 **Öğretmen Duyurusu:** Öğretmen, öğrenciler için duyuru yapabilir.
 
