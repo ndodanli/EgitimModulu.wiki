@@ -1,7 +1,7 @@
 # Gereksinim analizi
 
 ## Fonksiyonel Gereksinimler
-
+***
 **Kurum Kayıt Ol:** Kurum, seçtiği plana göre uygulamaya kayıt olabilir(Email onaylama).
 
 **Kurum Giriş Yap:** Kurum seçilen güvenlik yöntemine göre giriş yapar(2FA).
