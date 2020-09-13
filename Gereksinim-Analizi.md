@@ -6,6 +6,10 @@
 
 **Kurum Giriş Yap:** Kurum seçilen güvenlik yöntemine göre giriş yapar(2FA).
 
+**Kurum Duyurusu:** Kurum, öğretmenler ve öğrenciler için duyuru yapabilir.
+
+**Öğretmen Duyurusu:** Öğretmen, öğrenciler için duyuru yapabilir.
+
 **Öğretmen Üret:** Kurum, seçtiği plana göre öğretmen ekleyebilir.
 > Öğretmen kayıtları otomatik şekilde, kurum adları baz alınarak üretilebilir.
 
