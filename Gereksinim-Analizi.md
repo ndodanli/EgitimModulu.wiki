@@ -1,6 +1,6 @@
 # Gereksinim analizi
 
-### Ana Sayfa
+
 **Kurum Kayıt Ol:** Kurum, seçtiği plana göre uygulamaya kayıt olabilir.
 
 **Kurum Giriş Yap:** Kurum seçilen güvenlik yöntemine göre giriş yapar(2FA).
