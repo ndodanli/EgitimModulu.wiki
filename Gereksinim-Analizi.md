@@ -1,5 +1,5 @@
 # Gereksinim analizi
-***
+
 ## Fonksiyonel Gereksinimler
 
 **Kurum Kayıt Ol:** Kurum, seçtiği plana göre uygulamaya kayıt olabilir(Email onaylama).
