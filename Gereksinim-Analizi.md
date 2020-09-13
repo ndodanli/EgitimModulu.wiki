@@ -73,5 +73,13 @@
 **Öğretmen Bildirimi:** Öğretmen öğrencilere bildirim gönderebilir.
 >Masaüstü bildirimleri, belki telefon ve mail bildirimleri.
 
+**Öğrenci Profil Düzenleme:** Öğrenci, kurumu tarafından oluşturulan hesabının profilini düzenleyebilir.
+
+**Öğrenci Sınav Katılımı:** Öğrenci, öğretmenler tarafından oluşturulan sınavlara katılabilir.
+>Klasik ya da test sınavına, verilen süre aralığında
+
+**Öğrenci Sınav Takibi:** Öğrenci katıldığı ve katılacağı tüm sınavların detaylarını ve sonuçlarını takip edebilir.
+
+**Öğrenci Döküman Takibi:** Öğrenci, paylaşılan tüm dökümanları takip edebilir.
 
 
