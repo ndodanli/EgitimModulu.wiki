@@ -5,4 +5,5 @@
 
 **2. Öğretmen üret:** Kurumlar, seçtikleri planın sınırına göre öğretmen ekleyebilirler.
 > Öğretmenler otomatik şekilde, kurum adları baz alınarak üretilir
+
 > Öğretmenler istenilen adlara göre üretilirler
