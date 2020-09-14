@@ -9,6 +9,13 @@
 
 >Örn. öğrenci için sınavlara katılma, takip etme, döküman takibi işlemleri.
 
+**Uygulama ile iletişim:** Kurumunum, sorunlarını iletebilmesi için uygulama ile(destek ekibi) iletişime geçebilmesi.
+
+**Satın alma:** Kurumun, uygulamayı istediği plan ile satın alması.
+
+
+
+
 **Kurum Kayıt Ol:** Kurum, seçtiği plana göre uygulamaya kayıt olabilir(Email onaylama).
 
 **Kurum Giriş Yap:** Kurum seçilen güvenlik yöntemine göre giriş yapar(2FA).
@@ -55,11 +62,6 @@
 
 >Öğretmen test sınavı aracını kullanarak **test sınavı** hazırlayabilir.
 
-**Öğrenci Sınava Katılma:** Öğrenci sınavın tipine göre sınava katılabilir.
->Test sınavı olabilir.
-
->Klasik sınav olabilir.
-
 **Öğretmen Sınav Değerlendirme:** Öğretmen sınavı isteğine göre değerlendirebilir.
 >Test sınavını otomatik değerlendirmeye alabilir ya da kendi değerlendirebilir.
 
@@ -81,5 +83,7 @@
 **Öğrenci Sınav Takibi:** Öğrenci katıldığı ve katılacağı tüm sınavların detaylarını ve sonuçlarını takip edebilir.
 
 **Öğrenci Döküman Takibi:** Öğrenci, paylaşılan tüm dökümanları takip edebilir.
+
+**Öğrenci Öğretmen Soru Yardımı:** Öğrencilerin sorun yaşadığı veya anlamadıgı kısımları kuruma iletebilmeleri için oluşturulan mesaj gönderim alanıdır
 
 
